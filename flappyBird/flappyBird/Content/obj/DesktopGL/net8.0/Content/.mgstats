@@ -1,0 +1,6 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bird.png","C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bin/DesktopGL/Content/bird.xnb","TextureProcessor","Texture2DContent",1838,28485,0.225958
+"C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/flappyFont.spritefont","C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bin/DesktopGL/Content/flappyFont.xnb","FontDescriptionProcessor","SpriteFontContent",2068,70681,0.1757072
+"C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/flappyFontBig.spritefont","C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bin/DesktopGL/Content/flappyFontBig.xnb","FontDescriptionProcessor","SpriteFontContent",2068,267289,0.0284441
+"C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/floor.png","C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bin/DesktopGL/Content/floor.xnb","TextureProcessor","Texture2DContent",33275,5175445,0.3788141
+"C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/pipe.png","C:/Users/filip.hakansson2/flappyBird/flappyBird/Content/bin/DesktopGL/Content/pipe.xnb","TextureProcessor","Texture2DContent",235694,894085,0.2718831
